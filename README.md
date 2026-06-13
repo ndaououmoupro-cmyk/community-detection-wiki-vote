@@ -165,7 +165,7 @@ The dataset downloads automatically on first run.
 
 ## 👩‍💻 Author
 
-**Oumou** — Master 2 PIDA · Aspiring Data Scientist
+**Oumou N'DAOU** — Master 2 PIDA · Aspiring Data Scientist
 
 📍 Currently exchange student at UKM FTSM, Malaysia
 🎓 Interested in graph mining, network science, and applied machine learning
