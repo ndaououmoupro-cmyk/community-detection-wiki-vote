@@ -163,7 +163,7 @@ The dataset downloads automatically on first run.
 
 ---
 
-## 👩‍💻 Author
+## 👩🏿‍💻 Author
 
 **Oumou N'DAOU** — Master 2 PIDA · Aspiring Data Scientist
 
